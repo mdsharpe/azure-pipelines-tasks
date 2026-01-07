@@ -178,7 +178,7 @@ function getGithubEndPointToken(): string {
 
   switch (githubEndpointObject.scheme) {
     case 'PersonalAccessToken':
-      githubEndpointToken = githubEndpointObject.parameters.AccessToken;
+      githubEndpointToken = githubEndpointObject.parameters.accessToken;
       break;
     case 'OAuth':
       githubEndpointToken = githubEndpointObject.parameters.AccessToken;
